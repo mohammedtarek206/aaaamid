@@ -2,7 +2,7 @@ import axios from 'axios';
 
 const getBaseURL = () => {
     // Live production backend URL
-    return process.env.NEXT_PUBLIC_API_URL || 'https://elamid.vercel.app/api';
+    return process.env.NEXT_PUBLIC_API_URL || 'https://elamid-hv1r.vercel.app/api';
 };
 
 const api = axios.create({
